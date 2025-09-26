@@ -1,2 +1,2 @@
 # Portfolio
-Portfolio application using flutter
+Portfolio application using Flutter
